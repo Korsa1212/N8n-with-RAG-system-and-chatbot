@@ -1,0 +1,12 @@
+echo "# Architecture
+
+## Store Workflow
+Google Drive Trigger -> Download File -> Default Data Loader -> Text Splitter -> Ollama Embeddings -> Pinecone (insert)
+
+## Chat Workflow
+User Message -> AI Agent -> Pinecone (retrieve-as-tool) -> Groq LLM -> Answer
+
+## Key Concepts
+- Embeddings: nomic-embed-text converts text to 768-dimension vectors
+- Vector Search: Pinecone finds semantically similar chunks
+- RAG: Groq answers based only on retrieved document chunks" > docs/architecture.md
